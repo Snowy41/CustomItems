@@ -1,0 +1,137 @@
+name: CustomItems
+version: 2.2.0
+main: com.mcbzh.customitems.CustomItemsPlugin
+api-version: '1.21'
+author: MCBZH
+description: Custom items with special abilities and QoL features
+softdepend: [TeamsPlugin]
+
+commands:
+  customitems:
+    description: Main command for CustomItems plugin
+    usage: /customitems <give|list|reload|gui> [player] [item]
+    aliases: [ci, citems]
+
+  backpackadmin:
+    description: Admin commands for backpack management
+    usage: /backpackadmin <info|check|list|resetid|cleanup|reload>
+    permission: customitems.admin
+    aliases: [bpadmin, backpackdebug]
+
+permissions:
+  customitems.admin:
+    description: Access to all CustomItems commands
+    default: op
+    children:
+      customitems.give: true
+      customitems.reload: true
+  customitems.give:
+    description: Give custom items to players
+    default: op
+  customitems.reload:
+    description: Reload the plugin configuration
+    default: op
+  customitems.gui:
+    description: Open the custom items GUI browser
+    default: true
+  customitems.list:
+    description: List all custom items
+    default: true
+  customitems.use.*:
+    description: Use all custom items
+    default: true
+    children:
+      customitems.use.auto_smelt_pickaxe: true
+      customitems.use.tree_cutter_axe: true
+      customitems.use.vein_miner_pickaxe: true
+      customitems.use.portable_backpack: true
+      customitems.use.ender_backpack: true
+      customitems.use.magnet_ring: true
+      customitems.use.teleport_pearl: true
+      customitems.use.night_vision_goggles: true
+      customitems.use.speed_boots: true
+      customitems.use.grappling_hook: true
+      customitems.use.auto_replant_hoe: true
+      customitems.use.saturation_bread: true
+      customitems.use.repair_kit: true
+      customitems.use.experience_orb: true
+      customitems.use.spawn_compass: true
+      customitems.use.eternal_torch: true
+      customitems.use.unbreakable_book: true
+      customitems.use.portable_crafting_table: true
+      customitems.use.sleeping_bag: true
+      customitems.use.advanced_furnace: true
+      customitems.use.super_furnace: true
+      customitems.use.rabbits_foot_talisman: true
+      customitems.use.spider_eye_pendant: true
+      customitems.use.nautilus_shell_charm: true
+      customitems.use.phantom_membrane_glider: true
+      customitems.use.fire_resist_charm: true
+      customitems.use.breeze_rod_dash: true
+      customitems.use.amethyst_reveal: true
+      customitems.use.prismarine_shard_sonar: true
+      customitems.use.honey_regeneration_potion: true
+      customitems.use.trial_key_ring: true
+      customitems.use.wither_bone_mace: true
+      customitems.use.sculk_step_boots: true
+      customitems.use.lily_pad_sandals: true
+      customitems.use.lightning_conductor_trident: true
+      customitems.use.villager_mover: true
+      customitems.use.bee_saddle: true
+      customitems.use.guardian_golem_core: true
+      customitems.use.spawner_pickaxe: true
+      customitems.use.ender_pouch: true
+      customitems.use.harvester_scythe: true
+      customitems.use.ranchers_lasso: true
+      customitems.use.mining_gauntlets: true
+      customitems.use.lumber_charm: true
+      customitems.use.fortune_charm: true
+      customitems.use.biome_compass: true
+      customitems.use.neptunes_rod: true
+      customitems.use.wind_sail: true
+      customitems.use.medic_kit: true
+      customitems.use.bards_lute: true
+      customitems.use.swap_orb: true
+      customitems.use.gamblers_coin: true
+      customitems.use.disguise_mask: true
+      customitems.use.crimson_grappling_hook: true
+      customitems.use.chorus_fruit_staff: true
+      customitems.use.reality_anchor: true
+      customitems.use.villager_charm: true
+      customitems.use.frost_aspect_book: true
+      customitems.use.berserker_book: true
+      customitems.use.featherweight_book: true
+      customitems.use.execute_book: true
+      customitems.use.critical_strike_book: true
+      customitems.use.poison_aspect_book: true
+      customitems.use.wither_touch_book: true
+      customitems.use.web_slinger_gloves: true
+      customitems.use.anchor_chain: true
+      customitems.use.sniffer_egg_tracker: true
+      customitems.use.lifesteal_book: true
+      customitems.use.armor_shred_book: true
+      customitems.use.bleeding_edge_book: true
+      customitems.use.regeneration_book: true
+      customitems.use.stone_skin_book: true
+      customitems.use.evasion_book: true
+      customitems.use.last_stand_book: true
+      customitems.use.counter_strike_book: true
+      customitems.use.advanced_looting: true
+      customitems.use.advanced_sharpness: true
+      customitems.use.advanced_efficiency: true
+      customitems.use.wind_spear: true
+      customitems.use.socket_scroll: true
+      customitems.use.gemming_table: true
+      customitems.use.ruby: true
+      customitems.use.sapphire: true
+      customitems.use.emerald_gem: true
+      customitems.use.topaz: true
+      customitems.use.blood_ruby: true
+      customitems.use.ocean_sapphire: true
+      customitems.use.forest_emerald: true
+      customitems.use.solar_topaz: true
+      customitems.use.dragon_heart: true
+      customitems.use.wither_soul: true
+      customitems.use.ender_crystal_gem: true
+      customitems.use.prism_shard: true
+      customitems.use.firework_crossbow: true

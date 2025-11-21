@@ -1,0 +1,805 @@
+# CustomItems Plugin Configuration
+
+custom_blocks:
+  enabled: true
+  preserve_on_break: true
+  show_placement_message: true
+  show_break_message: true
+
+# Item settings
+items:
+  auto_smelt_pickaxe:
+    enabled: true
+    max_blocks: 64
+
+  tree_cutter_axe:
+    enabled: true
+    max_logs: 100
+
+  spawner_pickaxe:
+    enabled: true
+    recipe_enabled: true
+
+  villager_mover:
+    enabled: true
+    recipe_enabled: true
+    preserve_trades: true  # ← THIS IS IMPORTANT - you added trade preservation!
+    preserve_profession: true
+    preserve_level: true
+
+  web_slinger_gloves:
+    enabled: true
+    cooldown: 8  # seconds
+    pull_speed: 2.5  # blocks per second to blocks
+    pull_player_speed: 1.5  # blocks per second to player
+    slowness_duration: 40  # ticks (2 seconds)
+    slowness_level: 3  # Slowness IV
+    range: 20  # blocks
+
+  anchor_chain:
+    enabled: true
+    cooldown: 15  # seconds
+    duration: 4  # seconds anchored
+    range: 20  # blocks
+
+  sniffer_egg_tracker:
+    enabled: true
+    cooldown: 300  # 5 minutes in seconds
+    search_radius: 500  # blocks
+
+  vein_miner_pickaxe:
+    enabled: true
+    max_blocks: 50
+
+  socket_scroll:
+    enabled: true
+
+  gemming_table:
+    enabled: true
+
+  firework_crossbow:
+    enabled: true
+    cooldown: 10  # seconds
+    explosion_radius: 4.0  # blocks
+    max_damage: 8.0  # hearts (16 HP)
+    knockback_strength: 1.5
+
+  portable_backpack:
+    enabled: true
+    rows: 3  # 1-6 rows (9-54 slots)
+    keep_on_death: true
+
+  ender_backpack:
+    enabled: true
+
+  magnet_ring:
+    enabled: true
+    radius: 10
+    check_interval: 10  # ticks
+
+  # Tier 1 Talismans
+  rabbits_foot_talisman:
+    enabled: true
+    luck_boost: 1  # Luck level
+
+  spider_eye_pendant:
+    enabled: true
+    health_bar_range: 20  # blocks
+
+  nautilus_shell_charm:
+    enabled: true
+    water_speed_boost: 1  # Speed level in water
+
+  # Tier 2 Talismans
+  phantom_membrane_glider:
+    enabled: true
+    slow_fall_level: 1
+
+  fire_resist_charm:
+    enabled: true
+
+  # Tier 3 Talismans
+  breeze_rod_dash:
+    enabled: true
+    dash_power: 2.0  # Forward velocity
+    cooldown: 5  # seconds
+
+  amethyst_reveal:
+    enabled: true
+    duration: 5  # seconds
+    cooldown: 60  # seconds
+    range: 30  # blocks
+
+  prismarine_shard_sonar:
+    enabled: true
+    duration: 30  # seconds
+    cooldown: 120  # seconds
+    range: 100  # blocks
+
+  # Other Items
+  honey_regeneration_potion:
+    enabled: true
+    duration: 120  # seconds (2 minutes)
+    regeneration_level: 1
+
+  trial_key_ring:
+    enabled: true
+    max_keys: 27  # How many keys it can store
+
+  wither_bone_mace:
+    enabled: true
+    wither_duration: 3  # seconds
+    wither_level: 1
+    attack_speed_multiplier: 0.7  # 70% of normal speed
+
+  sculk_step_boots:
+    enabled: true
+
+  lily_pad_sandals:
+    enabled: true
+    water_walk_speed: 0.15  # Slow walk speed on water
+
+  lightning_conductor_trident:
+    enabled: true
+    cooldown: 5  # seconds
+
+  teleport_pearl:
+    enabled: true
+    cooldown: 30  # seconds
+
+  night_vision_goggles:
+    enabled: true
+
+  speed_boots:
+    enabled: true
+    speed_level: 2
+
+  grappling_hook:
+    enabled: true
+    max_distance: 30
+    cooldown: 3  # seconds
+
+  bee_saddle:
+    enabled: true
+    speed_multiplier: 0.5  # Bee flying speed attribute (vanilla is ~0.3)
+    movement_speed: 0.5    # Base movement speed when mounted
+    vertical_speed: 0.3    # Vertical movement speed (up/down)
+    sprint_multiplier: 2.0 # Speed multiplier when sprinting
+
+  guardian_golem_core:
+    enabled: true
+    health_multiplier: 2.0       # 2x vanilla golem health (200 HP instead of 100)
+    damage_multiplier: 1.5       # 1.5x vanilla damage (~21 damage instead of 14)
+    regen_amount: 1.0            # Health regen per second when out of combat
+    regen_delay_seconds: 5       # Seconds after combat before regen starts
+    guard_radius: 16
+
+  auto_replant_hoe:
+    enabled: true
+
+  unbreakable_book:
+    enabled: true
+
+  portable_crafting_table:
+    enabled: true
+
+  sleeping_bag:
+    enabled: true
+    cooldown: 5  # seconds
+
+  advanced_furnace:
+    enabled: true
+    speed_multiplier: 2  # 2x faster
+    fuel_efficiency: 2  # 2x fuel duration (50% less fuel)
+
+  super_furnace:
+    enabled: true
+    speed_multiplier: 4  # 4x faster
+    fuel_efficiency: 4  # 4x fuel duration (75% less fuel)
+
+  # ======== NEW CUSTOM ITEMS ========
+
+  # Utility Items
+  ender_pouch:
+    enabled: true
+
+  harvester_scythe:
+    enabled: true
+
+  ranchers_lasso:
+    enabled: true
+
+  mining_gauntlets:
+    enabled: true
+
+  # Passive Charms
+  lumber_charm:
+    enabled: true
+    sapling_boost: 0.25  # 25% more saplings/sticks
+    golden_apple_chance: 0.05  # 5% chance for golden apple from oak
+
+  fortune_charm:
+    enabled: true
+    double_drop_chance: 0.15  # 15% chance for double ore drops
+
+  # Exploration
+  biome_compass:
+    enabled: true
+    search_radius: 500  # blocks
+    cooldown: 2  # seconds
+
+  neptunes_rod:
+    enabled: true
+    double_fish_chance: 0.25  # 25% chance for double fish
+
+  wind_sail:
+    enabled: true
+    # Note: This is an elytra upgrade component, not a standalone item
+
+  # Team Support
+  medic_kit:
+    enabled: true
+    heal_amount: 8  # 4 hearts = 8 HP
+    max_uses: 10
+    cooldown: 30  # seconds
+    range: 5  # blocks
+
+
+  bards_lute:
+    enabled: true
+    buff_radius: 16  # blocks
+    resistance_duration: 300  # 15 seconds (in ticks)
+    regeneration_duration: 100  # 5 seconds (in ticks)
+    cooldown: 60  # seconds
+
+  # Combat/PVP
+  swap_orb:
+    enabled: true
+    max_range: 32  # blocks
+    cooldown: 60  # seconds
+
+  gamblers_coin:
+    enabled: true
+    good_duration: 600  # 30 seconds (in ticks)
+    bad_duration: 300  # 15 seconds (in ticks)
+    cooldown: 45  # seconds
+
+
+
+  # Fun/Roleplay
+  disguise_mask:
+    enabled: true
+    duration: 60  # seconds
+    cooldown: 300  # 5 minutes
+
+  # Nether-Tier
+  crimson_grappling_hook:
+    enabled: true
+    max_range: 25  # blocks
+    pull_strength: 3.5
+    cooldown: 2  # seconds
+
+  wind_spear:
+    enabled: true
+    cooldown: 5  # seconds
+    launch_power: 3.0  # Initial velocity multiplier (higher = faster/farther)
+    duration_ticks: 20  # How long the riptide animation lasts (20 ticks = 1 second)
+
+  # End-Tier
+  chorus_fruit_staff:
+    enabled: true
+    teleport_radius: 8  # blocks
+    max_range: 32  # blocks
+    cooldown: 10  # seconds
+
+  reality_anchor:
+    enabled: true
+    duration: 60  # seconds
+    block_radius: 16  # blocks
+    cooldown: 120  # 2 minutes
+
+  villager_charm:
+    enabled: true
+    discount_percent: 25.0  # 25% discount on trades
+
+
+enchantments:
+  # Maximum custom enchantments per item type
+  max_enchants_armor: 1      # Helmets, Chestplates, Leggings, Boots
+  max_enchants_weapons: 2    # Swords, Axes, Pickaxes, Tools, Tridents, Maces, Bows, Crossbows
+  max_enchants_default: 1    # Fallback for other items
+
+  frost_aspect:
+    enabled: true
+    slowness_duration: 60  # ticks (3 seconds)
+    freeze_chance: 0.30
+    freeze_duration: 20  # ticks (1 second)
+
+  berserker:
+    enabled: true
+    health_thresholds:
+      tier1: 0.50  # Below 50% HP = Strength I
+      tier2: 0.25  # Below 25% HP = Strength II
+      tier3: 0.10  # Below 10% HP = Strength III + Speed II
+
+  featherweight:
+    enabled: true
+    no_fall_damage: true
+    jump_boost_level: 2
+
+  execute:
+    enabled: true
+    health_threshold: 0.20  # Below 20% HP
+    trigger_chance: 0.15  # 15% chance
+
+  critical_strike:
+    enabled: true
+    trigger_chance: 0.20  # 20% chance
+    damage_multiplier: 2.5  # 2.5x damage
+
+  poison_aspect:
+    enabled: true
+    poison_duration: 200  # ticks (10 seconds)
+    poison_level: 3  # Poison III
+    nausea_duration: 100  # ticks (5 seconds)
+
+  wither_touch:
+    enabled: true
+    wither_duration: 160  # ticks (8 seconds)
+    wither_level: 2  # Wither II
+    weakness_duration: 100  # ticks (5 seconds)
+
+  advanced_looting:
+    enabled: true
+    extra_drops_min: 2          # Minimum extra items dropped
+    extra_drops_max: 4          # Maximum extra items dropped
+    head_drop_chance: 0.05      # 5% chance to drop mob head
+    rare_drop_bonus: 0.50       # +50% chance for rare drops
+
+  advanced_efficiency:
+    enabled: true
+    speed_multiplier: 1.75      # 75% faster (1.75x speed)
+    no_durability_chance: 0.10  # 10% chance to not consume durability
+    instant_break_soft: true    # Instantly break dirt, sand, gravel, etc.
+
+  advanced_sharpness:
+    enabled: true
+    bonus_damage: 8.0           # +8 damage (4 hearts)
+    double_damage_chance: 0.10  # 10% chance for double damage
+    armor_penetration: 0.25     # Ignore 25% of enemy armor
+
+  lifesteal:
+    enabled: true
+    heal_percent: 0.25  # 25% of damage dealt
+
+  armor_shred:
+    enabled: true
+    reduction_per_stack: 0.25  # 25% armor reduction
+    max_stacks: 3  # Max 75% reduction
+    duration: 8  # 8 seconds
+
+  bleeding_edge:
+    enabled: true
+    damage_per_tick: 0.5  # 0.5 damage per second
+    duration: 6  # 6 seconds
+    tick_interval: 20  # Every 1 second
+
+  regeneration:
+    enabled: true
+    heal_amount: 2.0  # 1 heart every 5 seconds
+    heal_interval: 100  # 5 seconds (in ticks)
+    pause_after_damage: 3  # 3 seconds
+
+  stone_skin:
+    enabled: true
+    damage_reduction: 0.15  # 15% damage reduction
+    speed_penalty: 0.05  # 5% speed reduction
+
+  evasion:
+    enabled: true
+    dodge_chance: 0.12  # 12% chance to dodge
+
+  last_stand:
+    enabled: true
+    health_threshold: 6.0  # Triggers at 3 hearts (6 HP)
+    absorption_hearts: 3  # Grants 3 absorption hearts
+    resistance_level: 2  # Resistance II
+    resistance_duration: 6 # 6 seconds
+    cooldown: 90 # 90 seconds
+
+  counter_strike:
+    enabled: true
+    trigger_chance: 0.30  # 30% chance
+    strength_level: 1  # Strength I
+    strength_duration: 60  # 3 seconds (in ticks)
+
+# Recipe settings
+recipes:
+  enabled: true
+  shaped_recipes: true
+
+# Mob drops configuration
+mob_drops:
+  enabled: true  # Master toggle for all mob drops
+  global_drop_rate_multiplier: 1.0
+
+  # Individual item drop settings (can disable specific items)
+
+  # Tier 1 Gems
+  ruby:
+    enabled: true
+  sapphire:
+    enabled: true
+  emerald_gem: # Note: different from emerald item
+    enabled: true
+  topaz:
+    enabled: true
+
+  # Tier 2 Gems
+  blood_ruby:
+    enabled: true
+  ocean_sapphire:
+    enabled: true
+  forest_emerald:
+    enabled: true
+  solar_topaz:
+    enabled: true
+
+  # Tier 3 Gems
+  dragon_heart:
+    enabled: true
+  wither_soul:
+    enabled: true
+  ender_crystal_gem: # Note: different from ender_crystal item
+    enabled: true
+  prism_shard:
+    enabled: true
+
+  eternal_torch:
+    enabled: true
+  repair_kit:
+    enabled: true
+  grappling_hook:
+    enabled: true
+  night_vision_goggles:
+    enabled: true
+  teleport_pearl:
+    enabled: true
+  portable_backpack:
+    enabled: true
+  speed_boots:
+    enabled: true
+  magnet_ring:
+    enabled: true
+  ender_backpack:
+    enabled: true
+  auto_smelt_pickaxe:
+    enabled: true
+  experience_orb:
+    enabled: true
+  saturation_bread:
+    enabled: true
+  vein_miner_pickaxe:
+    enabled: true
+  spawn_compass:
+    enabled: true
+  tree_cutter_axe:
+    enabled: true
+  auto_replant_hoe:
+    enabled: true
+  portable_crafting_table:
+    enabled: true
+  sleeping_bag:
+    enabled: true
+  advanced_furnace:
+    enabled: true
+  super_furnace:
+    enabled: true
+  web_slinger_gloves:
+    enabled: true
+  anchor_chain:
+    enabled: true
+  sniffer_egg_tracker:
+    enabled: true
+  # NEW ITEMS
+  ender_pouch:
+    enabled: true
+  harvester_scythe:
+    enabled: true
+  ranchers_lasso:
+    enabled: true
+  mining_gauntlets:
+    enabled: true
+  lumber_charm:
+    enabled: true
+  fortune_charm:
+    enabled: true
+  biome_compass:
+    enabled: true
+  neptunes_rod:
+    enabled: true
+  medic_kit:
+    enabled: true
+  bards_lute:
+    enabled: true
+  swap_orb:
+    enabled: true
+  gamblers_coin:
+    enabled: true
+  disguise_mask:
+    enabled: true
+  crimson_grappling_hook:
+    enabled: true
+  chorus_fruit_staff:
+    enabled: true
+  reality_anchor:
+    enabled: true
+  socket_scroll:
+    enabled: true
+  gemming_table:
+    enabled: true
+  rabbits_foot_talisman:
+    enabled: true
+  spider_eye_pendant:
+    enabled: true
+  nautilus_shell_charm:
+    enabled: true
+  phantom_membrane_glider:
+    enabled: true
+  fire_resist_charm:
+    enabled: true
+  breeze_rod_dash:
+    enabled: true
+  amethyst_reveal:
+    enabled: true
+  prismarine_shard_sonar:
+    enabled: true
+  honey_regeneration_potion:
+    enabled: true
+  trial_key_ring:
+    enabled: true
+  wither_bone_mace:
+    enabled: true
+  lightning_conductor_trident:
+    enabled: true
+  wind_sail:
+    enabled: true
+  villager_charm:
+    enabled: true
+  unbreakable_book:
+    enabled: true
+
+  refined_iron_core:
+    enabled: true
+  arcane_crystal_shard:
+    enabled: true
+  enchanted_silk:
+    enabled: true
+  nether_essence_core:
+    enabled: true
+  ender_crystal_fragment:
+    enabled: true
+  ancient_mechanism:
+    enabled: true
+  spirit_core:
+    enabled: true
+  temporal_shard:
+    enabled: true
+  ender_fragment:
+    enabled: true
+  dragon_scale_shard:
+    enabled: true
+  wither_essence:
+    enabled: true
+  storm_heart:
+    enabled: true
+  golem_core_fragment:
+    enabled: true
+# Chest loot configuration
+chest_loot:
+  enabled: true  # Master toggle for all chest loot
+
+
+  # Individual item loot settings (can disable specific items)
+
+  # Tier 1 Gems
+  ruby:
+    enabled: true
+  sapphire:
+    enabled: true
+  emerald_gem: # Note: different from emerald item
+    enabled: true
+  topaz:
+    enabled: true
+
+  # Tier 2 Gems
+  blood_ruby:
+    enabled: true
+  ocean_sapphire:
+    enabled: true
+  forest_emerald:
+    enabled: true
+  solar_topaz:
+    enabled: true
+
+  # Tier 3 Gems
+  dragon_heart:
+    enabled: true
+  wither_soul:
+    enabled: true
+  ender_crystal_gem: # Note: different from ender_crystal item
+    enabled: true
+  prism_shard:
+    enabled: true
+
+  eternal_torch:
+    enabled: true
+  repair_kit:
+    enabled: true
+  saturation_bread:
+    enabled: true
+  magnet_ring:
+    enabled: true
+  vein_miner_pickaxe:
+    enabled: true
+  auto_smelt_pickaxe:
+    enabled: true
+  night_vision_goggles:
+    enabled: true
+  grappling_hook:
+    enabled: true
+  teleport_pearl:
+    enabled: true
+  ender_backpack:
+    enabled: true
+  experience_orb:
+    enabled: true
+  spawn_compass:
+    enabled: true
+  speed_boots:
+    enabled: true
+  portable_backpack:
+    enabled: true
+  tree_cutter_axe:
+    enabled: true
+  auto_replant_hoe:
+    enabled: true
+  bee_saddle:
+    enabled: true
+  guardian_golem_core:
+    enabled: true
+  villager_mover:
+    enabled: true
+  spawner_pickaxe:
+    enabled: true
+  portable_crafting_table:
+    enabled: true
+  sleeping_bag:
+    enabled: true
+  advanced_furnace:
+    enabled: true
+  super_furnace:
+    enabled: true
+  web_slinger_gloves:
+    enabled: true
+  anchor_chain:
+    enabled: true
+  sniffer_egg_tracker:
+    enabled: true
+  # NEW ITEMS
+  ender_pouch:
+    enabled: true
+  harvester_scythe:
+    enabled: true
+  ranchers_lasso:
+    enabled: true
+  mining_gauntlets:
+    enabled: true
+  lumber_charm:
+    enabled: true
+  fortune_charm:
+    enabled: true
+  biome_compass:
+    enabled: true
+  neptunes_rod:
+    enabled: true
+  medic_kit:
+    enabled: true
+  bards_lute:
+    enabled: true
+  swap_orb:
+    enabled: true
+  gamblers_coin:
+    enabled: true
+  disguise_mask:
+    enabled: true
+  crimson_grappling_hook:
+    enabled: true
+  chorus_fruit_staff:
+    enabled: true
+  reality_anchor:
+    enabled: true
+
+# General settings
+general:
+  debug_mode: false
+  give_on_join: false
+
+rare_drop_notifications:
+  enabled: true
+  show_for_components: true
+  show_for_custom_items: true
+  minimum_rarity: "rare"  # none, common, rare, epic, legendary
+
+boss_drops:
+  ender_dragon:
+    enabled: true
+    dragon_scale_shard_min: 3
+    dragon_scale_shard_max: 5
+    announce_in_chat: true
+  wither:
+    enabled: true
+    wither_essence_min: 2
+    wither_essence_max: 3
+    announce_in_chat: true
+
+components:
+  enabled: true
+  recipes:
+    enabled: true
+  drops:
+    enabled: true
+    tier1_multiplier: 1.0
+    tier2_multiplier: 1.0
+    tier3_multiplier: 1.0
+  chest_loot:
+    enabled: true
+
+gem_system:
+  enabled: true
+
+  # Socket System
+  sockets:
+    enabled: true
+    max_sockets_per_item: 3
+    socket_scroll_chance: 0.005  # 0.5% chance from hostile mobs
+
+  # Gemming Table
+  gemming_table:
+    enabled: true
+    placement_message: true
+    break_message: true
+
+  # Gem Stats Application
+  stats:
+    enabled: true
+    apply_to_custom_items: true
+    apply_to_vanilla_items: true
+
+    # Stat multipliers (adjust for balance)
+    damage_multiplier: 1.0
+    defense_multiplier: 1.0
+    lifesteal_multiplier: 1.0
+    crit_chance_multiplier: 1.0
+
+
+# Messages
+messages:
+  prefix: "&8[&6CustomItems&8]&r "
+  no_permission: "&cYou don't have permission to use this!"
+  item_given: "&aYou received %item%!"
+  cooldown: "&cThis item is on cooldown! Wait %time% seconds."
+  flight_enabled: "&aFlight enabled for %time% seconds!"
+  flight_disabled: "&cFlight disabled!"
+  teleport_set: "&aHome location set!"
+  teleport_success: "&aTeleported to home!"
+  backpack_full: "&cYour backpack is full!"
+  rare_drop: "&6&l✦ &eRare Drop: %item%!"
+  gem_inserted: "&a&l✔ &7Inserted %gem% &7Gem!"
+  gem_extracted: "&c&l✘ &7Extracted %gem% &7Gem!"
+  socket_added: "&a&l✔ &7Added &6%count% socket(s) &7to your item!"
+  no_sockets: "&c&l✘ &7This item has no sockets!"
+  socket_filled: "&c&l✘ &7Socket already filled!"
+  need_socket_scroll: "&c&l✘ &7You need a &eSocket Scroll &7to add sockets!"
+  cannot_socket: "&c&l✘ &7This item cannot have sockets!"
+  already_socketed: "&c&l✘ &7This item already has sockets!"

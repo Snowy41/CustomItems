@@ -1,0 +1,251 @@
+CUSTOM ITEMS LIST - READY TO COPY AND PASTE
+============================================
+
+ORIGINAL ITEMS
+--------------
+1. Auto-Smelt Pickaxe
+   - Automatically smelts ores when you mine them!
+   - No more furnaces needed!
+
+2. Tree Cutter Axe
+   - Chops down entire trees with a single swing!
+   - Lumberjack's dream!
+
+3. Vein Miner Pickaxe
+   - Mines entire ore veins at once!
+   - The ultimate mining tool!
+
+
+QUALITY OF LIFE ITEMS
+---------------------
+4. Portable Backpack
+   - 27 extra inventory slots
+   - Right-click to open!
+   - Keeps items on death!
+
+5. Ender Backpack
+   - Opens your ender chest from anywhere!
+   - Interdimensional storage!
+
+6. Magnet Ring
+   - Attracts items in a 10 block radius
+   - Hold in hand to activate
+   - Never miss loot again!
+
+7. Teleport Pearl
+   - Right-click to set home
+   - Shift + Right-click to teleport
+   - Instant travel!
+
+8. Night Vision Goggles
+   - Permanent night vision while equipped
+   - See in the dark!
+
+9. Speed Boots
+   - Permanent Speed II while equipped
+   - Gotta go fast!
+
+10. Grappling Hook
+    - Right-click to launch
+    - Pull yourself to blocks!
+    - Spiderman style!
+
+11. Auto-Replant Hoe
+    - Automatically replants crops when harvesting!
+    - Efficient farming!
+
+
+FOOD ITEMS
+----------
+12. Saturation Bread
+    - Fills hunger completely
+    - Right-click to consume
+    - Never go hungry again!
+
+
+UTILITY ITEMS
+-------------
+13. Repair Kit
+    - Right-click to repair the item in your hand
+    - Fix your tools instantly!
+
+14. Experience Orb
+    - Grants 10 experience levels
+    - Right-click to use
+    - Level up quickly!
+
+15. Spawn Compass
+    - Always points to world spawn
+    - Right-click to teleport
+    - Never get lost!
+
+16. Eternal Torch
+    - Never burns out
+    - Places light instantly
+    - Infinite light source!
+
+17. Unbreakable Enchantment Book
+    - A legendary tome containing the secrets of eternal durability
+    - Makes items completely unbreakable
+    - Works on all tools, weapons & armor
+    - Works on custom items too!
+    - Combine with any item in an anvil or use /customitems apply
+    - Very rare and powerful!
+
+18. Portable Crafting Table
+    - Access a crafting table from anywhere!
+    - Right-click to open
+    - Craft on the go!
+
+19. Sleeping Bag
+    - Right-click on ground to sleep
+    - Skips the night instantly
+    - Does not set spawn point
+    - Works anywhere!
+    - Adventurer's essential!
+
+20. Advanced Furnace
+    - Smelts 2x faster
+    - Uses 50% less fuel
+    - Place like a normal furnace
+    - Efficient smelting!
+
+21. Super Furnace
+    - Smelts 4x faster
+    - Uses 75% less fuel
+    - Place like a normal furnace
+    - Ultimate smelting power!
+
+22. Honey Regeneration Potion
+    - Drink for slow regeneration
+    - Regeneration I for 2 minutes
+    - Gentle healing over time
+    - Sweet as honey, healing as gold
+
+23. Trial Key Ring
+    - Stores multiple trial keys
+    - Right-click to manage keys
+    - Can hold both normal and ominous trial keys
+    - Organization is key!
+
+
+WEAPONS & COMBAT
+----------------
+24. Wither Bone Mace
+    - Slower attack speed
+    - Inflicts Wither I briefly
+    - Heavy but deadly weapon
+    - Decay follows every strike...
+
+25. Lightning Conductor Trident
+    - Summons lightning on impact
+    - Works without thunderstorms
+    - Channeling without weather requirement
+    - Command the storm itself!
+
+
+MOUNT & SUMMON ITEMS
+--------------------
+26. Bee Saddle
+    - Right-click to spawn a ridable bee
+    - Use again to despawn your bee
+    - Control with WASD, SPACE to fly up
+    - Cooldown: 30 seconds (after despawn)
+    - Max distance: 50 blocks
+    - Bzzzz into battle!
+
+27. Guardian Golem Core
+    - Right-click a block to summon a powerful guardian golem
+    - Enhancements:
+      • 2x health
+      • 1.5x damage
+      • Regenerates when not in combat
+      • Guards a 16 block radius
+    - Use item again to despawn golem
+    - One golem per player
+    - Protector of your domain!
+
+
+SPECIAL TOOLS
+-------------
+28. Villager Mover
+    - Right-click a villager to pick them up
+    - Shift + Right-click to place them down
+    - Safely transport your villagers!
+
+29. Spawner Pickaxe
+    - Mine spawners and keep them!
+    - Preserves the mob type
+    - Works on any spawner
+    - Collect them all!
+    - Very rare and powerful!
+
+
+TIER 1 TALISMANS (Hotbar)
+--------------------------
+30. Rabbit's Foot Talisman
+    - Keep in hotbar for effect
+    - Increases luck slightly
+    - Better loot from chests & mobs
+    - Tier 1 Talisman
+    - Fortune favors the prepared...
+
+31. Spider Eye Pendant
+    - Keep in hotbar for effect
+    - See mob health bars
+    - Shows HP above hostile mobs
+    - Tier 1 Talisman
+    - Eight eyes see all...
+
+32. Nautilus Shell Charm
+    - Keep in hotbar for effect
+    - Increases water movement speed
+    - Slight boost while swimming
+    - Tier 1 Talisman
+    - Flow with the current...
+
+
+TIER 2 TALISMANS (Offhand)
+---------------------------
+33. Phantom Membrane Glider
+    - Hold in offhand to activate
+    - Slow falling when jumping
+    - Glide gracefully downward
+    - Tier 2 Talisman
+    - Float like a phantom...
+
+34. Fire Resist Charm
+    - Hold in offhand to activate
+    - Grants fire resistance
+    - Protects from lava & fire
+    - Tier 2 Talisman
+    - Embraced by flames...
+
+
+TIER 3 TALISMANS (Active Use)
+------------------------------
+35. Breeze Rod Dash
+    - Right-click to dash forward
+    - Quick burst of speed
+    - Cooldown: 10 seconds
+    - Tier 3 Talisman
+    - Swift as the wind...
+
+36. Amethyst Reveal
+    - Right-click to reveal entities
+    - See players/mobs through walls
+    - Duration: 5 seconds
+    - Cooldown: 60 seconds
+    - Tier 3 Talisman
+    - Nothing stays hidden...
+
+37. Prismarine Shard Sonar
+    - Right-click to scan underwater
+    - Highlights ocean structures
+    - Cooldown: 2 minutes
+    - Tier 3 Talisman
+    - The ocean reveals its secrets...
+
+
+TOTAL: 37 Custom Items
+
